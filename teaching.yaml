@@ -1,70 +1,70 @@
-name: cypher-teaching
-label: Cypher · Teaching — Clearroom
-description: "morning light on a well-kept classroom table — light."
+name: 'cypher-teaching'
+label: 'Cypher · Teaching — Clearroom'
+description: 'morning light on a well-kept classroom table — light.'
 
 palette:
   background:
-    hex: "#e8e6e0"
+    hex: '#e8e6e0'
     alpha: 1.0
   midground:
-    hex: "#20211c"
+    hex: '#20211c'
     alpha: 1.0
   foreground:
-    hex: "#2d7a58"
+    hex: '#2d7a58'
     alpha: 0.0
-  warmGlow: "rgba(32, 33, 28, 0.05)"
+  warmGlow: 'rgba(32, 33, 28, 0.05)'
   noiseOpacity: 0
 
 typography:
   fontSans: '"Literata", "Literata Fallback", Georgia, serif'
   fontMono: '"Red Hat Mono", "RHM Fallback", ui-monospace, "Courier New", monospace'
   fontDisplay: '"Literata", "Literata Fallback", Georgia, serif'
-  fontUrl: "https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Red+Hat+Mono:wght@400..700&display=swap"
-  baseSize: "17px"
-  lineHeight: "1.55"
-  letterSpacing: "0"
+  fontUrl: 'https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Red+Hat+Mono:wght@400..700&display=swap'
+  baseSize: '17px'
+  lineHeight: '1.55'
+  letterSpacing: '0'
 
 layout:
-  radius: "0.5rem"
+  radius: '0.5rem'
   density: comfortable
 
 assets:
-  bg: "none"
+  bg: 'none'
 
 colorOverrides:
-  card: "#eeeeee"
-  cardForeground: "#20211c"
-  popover: "#eeede7"
-  popoverForeground: "#20211c"
-  primary: "#2d7a58"
-  primaryForeground: "#fdfcf6"
-  secondary: "#eeede7"
-  secondaryForeground: "#20211c"
-  muted: "#eeede7"
-  mutedForeground: "#60615f"
-  accent: "#eeede7"
-  accentForeground: "#2d7a58"
-  destructive: "#a93529"
-  destructiveForeground: "#fdfcf6"
-  success: "#2d7a58"
-  warning: "#8a6116"
-  border: "#ddd9cb"
-  input: "#ddd9cb"
-  ring: "#2d7a58"
+  card: '#eeeeee'
+  cardForeground: '#20211c'
+  popover: '#eeede7'
+  popoverForeground: '#20211c'
+  primary: '#2d7a58'
+  primaryForeground: '#fdfcf6'
+  secondary: '#eeede7'
+  secondaryForeground: '#20211c'
+  muted: '#eeede7'
+  mutedForeground: '#60615f'
+  accent: '#eeede7'
+  accentForeground: '#2d7a58'
+  destructive: '#a93529'
+  destructiveForeground: '#fdfcf6'
+  success: '#2d7a58'
+  warning: '#8a6116'
+  border: '#ddd9cb'
+  input: '#ddd9cb'
+  ring: '#2d7a58'
 
 componentStyles:
   card:
-    background: "#eeeeee"
-    boxShadow: "0 1px 2px rgba(28, 26, 21, 0.05), 0 4px 12px rgba(28, 26, 21, 0.07)"
+    background: '#eeeeee'
+    boxShadow: '0 1px 2px rgba(28, 26, 21, 0.05), 0 4px 12px rgba(28, 26, 21, 0.07)'
   header:
-    background: "#e8e6e0"
-    borderBottom: "1px solid #ddd9cb"
+    background: '#e8e6e0'
+    borderBottom: '1px solid #ddd9cb'
   backdrop:
-    background: "#e8e6e0"
-    fillerOpacity: "0"
-    fillerBlendMode: "normal"
-    backgroundSize: "auto"
-    backgroundPosition: "center"
+    background: '#e8e6e0'
+    fillerOpacity: '0'
+    fillerBlendMode: 'normal'
+    backgroundSize: 'auto'
+    backgroundPosition: 'center'
 
 customCSS: |
   /* Canvas + core design-system vars. */

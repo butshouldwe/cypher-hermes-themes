@@ -1,70 +1,70 @@
-name: cypher-core
-label: Cypher · Core — Evidence Workshop
-description: "documents on a workshop table — light."
+name: 'cypher-core'
+label: 'Cypher · Core — Evidence Workshop'
+description: 'documents on a workshop table — light.'
 
 palette:
   background:
-    hex: "#e3e0d6"
+    hex: '#e3e0d6'
     alpha: 1.0
   midground:
-    hex: "#1c1a15"
+    hex: '#1c1a15'
     alpha: 1.0
   foreground:
-    hex: "#2352c8"
+    hex: '#2352c8'
     alpha: 0.0
-  warmGlow: "rgba(28, 26, 21, 0.05)"
+  warmGlow: 'rgba(28, 26, 21, 0.05)'
   noiseOpacity: 0
 
 typography:
   fontSans: '"Literata", "Literata Fallback", Georgia, serif'
   fontMono: '"Red Hat Mono", "RHM Fallback", ui-monospace, "Courier New", monospace'
   fontDisplay: '"Literata", "Literata Fallback", Georgia, serif'
-  fontUrl: "https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Red+Hat+Mono:wght@400..700&display=swap"
-  baseSize: "17px"
-  lineHeight: "1.55"
-  letterSpacing: "0"
+  fontUrl: 'https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Red+Hat+Mono:wght@400..700&display=swap'
+  baseSize: '17px'
+  lineHeight: '1.55'
+  letterSpacing: '0'
 
 layout:
-  radius: "0.5rem"
+  radius: '0.5rem'
   density: comfortable
 
 assets:
-  bg: "none"
+  bg: 'none'
 
 colorOverrides:
-  card: "#eeece4"
-  cardForeground: "#1c1a15"
-  popover: "#ebe8de"
-  popoverForeground: "#1c1a15"
-  primary: "#2352c8"
-  primaryForeground: "#fdfbf3"
-  secondary: "#ebe8de"
-  secondaryForeground: "#1c1a15"
-  muted: "#ebe8de"
-  mutedForeground: "#5f5a50"
-  accent: "#ebe8de"
-  accentForeground: "#2352c8"
-  destructive: "#a93529"
-  destructiveForeground: "#fdfbf3"
-  success: "#2d6f52"
-  warning: "#8a6116"
-  border: "#d9d2c2"
-  input: "#d9d2c2"
-  ring: "#2352c8"
+  card: '#eeece4'
+  cardForeground: '#1c1a15'
+  popover: '#ebe8de'
+  popoverForeground: '#1c1a15'
+  primary: '#2352c8'
+  primaryForeground: '#fdfbf3'
+  secondary: '#ebe8de'
+  secondaryForeground: '#1c1a15'
+  muted: '#ebe8de'
+  mutedForeground: '#5f5a50'
+  accent: '#ebe8de'
+  accentForeground: '#2352c8'
+  destructive: '#a93529'
+  destructiveForeground: '#fdfbf3'
+  success: '#2d6f52'
+  warning: '#8a6116'
+  border: '#d9d2c2'
+  input: '#d9d2c2'
+  ring: '#2352c8'
 
 componentStyles:
   card:
-    background: "#eeece4"
-    boxShadow: "0 1px 2px rgba(28, 26, 21, 0.05), 0 4px 12px rgba(28, 26, 21, 0.07)"
+    background: '#eeece4'
+    boxShadow: '0 1px 2px rgba(28, 26, 21, 0.05), 0 4px 12px rgba(28, 26, 21, 0.07)'
   header:
-    background: "#e3e0d6"
-    borderBottom: "1px solid #d9d2c2"
+    background: '#e3e0d6'
+    borderBottom: '1px solid #d9d2c2'
   backdrop:
-    background: "#e3e0d6"
-    fillerOpacity: "0"
-    fillerBlendMode: "normal"
-    backgroundSize: "auto"
-    backgroundPosition: "center"
+    background: '#e3e0d6'
+    fillerOpacity: '0'
+    fillerBlendMode: 'normal'
+    backgroundSize: 'auto'
+    backgroundPosition: 'center'
 
 customCSS: |
   /* Canvas + core design-system vars. */
