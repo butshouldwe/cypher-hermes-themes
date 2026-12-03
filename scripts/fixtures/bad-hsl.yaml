@@ -1,0 +1,33 @@
+# Fixture: a theme whose border HSL triple has a non-numeric lightness.
+# scripts/validate.py must exit non-zero on this file; CI enforces that.
+name: fixture-broken-border
+label: Fixture · broken border
+description: 'validator fixture, not a theme.'
+palette:
+  background: { hex: '#101013', alpha: 1.0 }
+  midground: { hex: '#f0efe8', alpha: 1.0 }
+  foreground: { hex: '#4dd6c6', alpha: 0.0 }
+  warmGlow: 'rgba(240, 239, 232, 0.05)'
+  noiseOpacity: 0
+typography:
+  fontSans: 'serif'
+  fontMono: 'monospace'
+  fontDisplay: 'serif'
+  fontUrl: 'https://example.com/fonts.css'
+  baseSize: '17px'
+  lineHeight: '1.55'
+  letterSpacing: '0'
+colorOverrides:
+  card: '#1b1c2b'
+  cardForeground: '#efeadd'
+  popover: '#1b1c2b'
+  popoverForeground: '#efeadd'
+  primary: '#d9a94e'
+  primaryForeground: '#141520'
+  border: 'rgba(239, 234, 221, 0.14)'
+componentStyles:
+  card: { background: '#1b1c2b' }
+customCSS: |
+  :root {
+    --border: 239 7% fifty% !important;
+  }

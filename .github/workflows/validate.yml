@@ -3,12 +3,30 @@ on:
   pull_request:
   push:
     branches: [main]
+
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Pinned by commit SHA; the trailing comment names the release.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with: { python-version: "3.12" }
       - run: pip install pyyaml
-      - run: python3 scripts/validate.py
+      - name: Validate every theme
+        run: python3 scripts/validate.py
+      - name: Validator rejects a NaN colour
+        run: |
+          if python3 scripts/validate.py scripts/fixtures/nan.yaml; then
+            echo "::error file=scripts/fixtures/nan.yaml::validator accepted a theme with NaN"
+            exit 1
+          fi
+      - name: Validator rejects a malformed HSL triple
+        run: |
+          if python3 scripts/validate.py scripts/fixtures/bad-hsl.yaml; then
+            echo "::error file=scripts/fixtures/bad-hsl.yaml::validator accepted a malformed HSL triple"
+            exit 1
+          fi
